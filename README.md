@@ -299,6 +299,7 @@ Last 80 apps that were recently added to list!
 - `WDM` [MCSL 2](https://github.com/MCSLTeam/MCSL2) <sup>`FOSS`</sup>
 - `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) <sup>`FOSS`</sup>
 - `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) <sup>`FOSS`</sup>
+- `WD` [NotchNook Windows](https://notchnook.win/) `💰` <!-- logo: https://notchnook.win/img/icon-128.webp -->
 - `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) <sup>`FOSS`</sup>
 - `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) <sup>`FOSS`</sup>
 - `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) <sup>`FOSS`</sup>
@@ -1499,6 +1500,7 @@ Last 80 apps that were recently added to list!
 - `WD` [NetFox](https://github.com/uponatime2019/NetFox) <sup>`FOSS`</sup>
 - `WD` [Network Speed Checker](https://github.com/uponatime2019/NetworkSpeedChecker) <sup>`FOSS`</sup>
 - `WDM` [Never Sleep](https://apps.microsoft.com/detail/9npwdqzrg923).
+- `WD` [NotchNook Windows](https://notchnook.win/) `💰` <!-- logo: https://notchnook.win/img/icon-128.webp -->
 - `WD` [Notification Reader](https://github.com/Sudan-Dhungana/NotificationReader-WinUIApp) <sup>`FOSS`</sup>
 - `WD` [NvwUpd](https://github.com/zlicdt/nvwupd) <sup>`FOSS`</sup>
 - `WDM` [OmenFlow](https://github.com/yunusemreyl/omen-space-windows) <sup>`FOSS`</sup>
