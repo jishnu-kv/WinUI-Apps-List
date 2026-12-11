@@ -244,7 +244,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 82 apps that were recently added to list!
+Last 83 apps that were recently added to list!
 
 - `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) <sup>`FOSS`</sup>
 - `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) <sup>`FOSS`</sup>
@@ -1262,7 +1262,7 @@ Last 82 apps that were recently added to list!
 - `WDM` [Disk Info](https://github.com/MicaApps/DiskInfo) <sup>`FOSS`</sup>
 - `WD` [Fluent Sensors](https://github.com/cechout/fluent-sensors) <sup>`FOSS`</sup>
 - `WDM` [Hardware information (temperature monitoring)](https://apps.microsoft.com/detail/9n9q4ld8286v)
-- `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/nks-hub/nks-taskmgr/master/assets/app.png -->
+- `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup>
 - `WDM` [NockMon](https://github.com/nockawa/NockMon) <sup>`FOSS`</sup>
 - `WD` [PingBoard](https://github.com/hkrob/PingBoard) <sup>`FOSS`</sup>
 - `WDA` [ProcView](https://apps.microsoft.com/detail/9mx5ggzckjp7)
