@@ -244,7 +244,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 80 apps that were recently added to list!
+Last 82 apps that were recently added to list!
 
 - `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) <sup>`FOSS`</sup>
 - `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) <sup>`FOSS`</sup>
@@ -264,6 +264,7 @@ Last 80 apps that were recently added to list!
 - `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) <sup>`FOSS`</sup>
 - `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) <sup>`FOSS`</sup>
 - `WD` [CompInfo](https://github.com/OceanCyanTech/CompInfo) <sup>`FOSS`</sup>
+- `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) <sup>`FOSS`</sup>
 - `WDM` [DarkMode 2](https://github.com/Lunova-Studio/DarkMode2) <sup>`FOSS`</sup>
 - `WD` [Diamond DiskMark And SMART](https://github.com/uponatime2019/DiamondDiskMarkAndSMART) <sup>`FOSS`</sup>
@@ -300,6 +301,7 @@ Last 80 apps that were recently added to list!
 - `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) <sup>`FOSS`</sup>
 - `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) <sup>`FOSS`</sup>
 - `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup>
+- `WD` [NotchNook Windows](https://notchnook.win/) `💰`
 - `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) <sup>`FOSS`</sup>
 - `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) <sup>`FOSS`</sup>
 - `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) <sup>`FOSS`</sup>
@@ -743,6 +745,7 @@ Last 80 apps that were recently added to list!
 - `WDM` [ArtWork](https://github.com/ghost1372/ArtWork) <sup>`FOSS`</sup>
 - `WDM` [ArtWorks](https://apps.microsoft.com/detail/9n5l51xtrj19)
 - `WD` [AT-Image-Converter](https://github.com/airtaxi/AT-Image-Converter) <sup>`FOSS`</sup>
+- `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `WD` [FaceFusion](https://apps.microsoft.com/detail/9n51zv1t45wr)
 - `WDM` [HEIC Converter - ModernHEIC Converter](https://apps.microsoft.com/detail/9n3r0h3x6gm9)
 - `WDM` [HEIC to JPEG](https://apps.microsoft.com/store/detail/9ntvcmpjm5v3)
@@ -1501,6 +1504,7 @@ Last 80 apps that were recently added to list!
 - `WD` [NetFox](https://github.com/uponatime2019/NetFox) <sup>`FOSS`</sup>
 - `WD` [Network Speed Checker](https://github.com/uponatime2019/NetworkSpeedChecker) <sup>`FOSS`</sup>
 - `WDM` [Never Sleep](https://apps.microsoft.com/detail/9npwdqzrg923).
+- `WD` [NotchNook Windows](https://notchnook.win/) `💰`
 - `WD` [Notification Reader](https://github.com/Sudan-Dhungana/NotificationReader-WinUIApp) <sup>`FOSS`</sup>
 - `WD` [NvwUpd](https://github.com/zlicdt/nvwupd) <sup>`FOSS`</sup>
 - `WDM` [OmenFlow](https://github.com/yunusemreyl/omen-space-windows) <sup>`FOSS`</sup>
