@@ -253,6 +253,7 @@ Last 80 apps that were recently added to list!
 - `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) <sup>`FOSS`</sup>
 - `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) <sup>`FOSS`</sup>
 - `WDM` [Audio Router](https://github.com/ShortDevelopment/Audio-Router) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Aurequo](https://github.com/tiendungdo12/Aurequo) <sup>`FOSS`</sup>
 - `WDM` [AZMusicDownloader](https://github.com/AZ-Studio-2023/AZMusicDownloader) <sup>`FOSS`</sup>
 - `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) <sup>`FOSS`</sup>
 - `WD` [Better Win Clipboard](https://github.com/uponatime2019/BetterWinClipboard) <sup>`FOSS`</sup>
@@ -376,6 +377,7 @@ Last 80 apps that were recently added to list!
 - `WDM` [Ai Super Resolution](https://apps.microsoft.com/detail/9nthdwb338st) `💰`
 - `WD` [AI Video Upscaler](https://apps.microsoft.com/detail/9pdqmvzz2c1h) `💰`
 - `WD` [AiLogAnalyzer](https://github.com/smartzan63/AiLogAnalyzer) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Aurequo](https://github.com/tiendungdo12/Aurequo) <sup>`FOSS`</sup>
 - `WDM` [AUTOVID](https://apps.microsoft.com/detail/9n4z3q5n10qr)
 - `WDM` [Interviewer Copilot](https://apps.microsoft.com/detail/9pjvpmsb6gvh)
 - `WDM` [Jailbreak Tool](https://github.com/dazhiyi2/jailbreak-tool) <sup>`FOSS`</sup>
