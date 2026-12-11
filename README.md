@@ -300,6 +300,7 @@ Last 82 apps that were recently added to list!
 - `WDM` [MCSL 2](https://github.com/MCSLTeam/MCSL2) <sup>`FOSS`</sup>
 - `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) <sup>`FOSS`</sup>
 - `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) <sup>`FOSS`</sup>
+- `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup>
 - `WD` [NotchNook Windows](https://notchnook.win/) `💰`
 - `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) <sup>`FOSS`</sup>
 - `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) <sup>`FOSS`</sup>
@@ -1261,6 +1262,7 @@ Last 82 apps that were recently added to list!
 - `WDM` [Disk Info](https://github.com/MicaApps/DiskInfo) <sup>`FOSS`</sup>
 - `WD` [Fluent Sensors](https://github.com/cechout/fluent-sensors) <sup>`FOSS`</sup>
 - `WDM` [Hardware information (temperature monitoring)](https://apps.microsoft.com/detail/9n9q4ld8286v)
+- `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/nks-hub/nks-taskmgr/master/assets/app.png -->
 - `WDM` [NockMon](https://github.com/nockawa/NockMon) <sup>`FOSS`</sup>
 - `WD` [PingBoard](https://github.com/hkrob/PingBoard) <sup>`FOSS`</sup>
 - `WDA` [ProcView](https://apps.microsoft.com/detail/9mx5ggzckjp7)
