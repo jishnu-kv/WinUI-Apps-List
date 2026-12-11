@@ -264,6 +264,7 @@ Last 81 apps that were recently added to list!
 - `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) <sup>`FOSS`</sup>
 - `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) <sup>`FOSS`</sup>
 - `WD` [CompInfo](https://github.com/OceanCyanTech/CompInfo) <sup>`FOSS`</sup>
+- `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) <sup>`FOSS`</sup>
 - `WDM` [DarkMode 2](https://github.com/Lunova-Studio/DarkMode2) <sup>`FOSS`</sup>
 - `WD` [Diamond DiskMark And SMART](https://github.com/uponatime2019/DiamondDiskMarkAndSMART) <sup>`FOSS`</sup>
@@ -743,6 +744,7 @@ Last 81 apps that were recently added to list!
 - `WDM` [ArtWork](https://github.com/ghost1372/ArtWork) <sup>`FOSS`</sup>
 - `WDM` [ArtWorks](https://apps.microsoft.com/detail/9n5l51xtrj19)
 - `WD` [AT-Image-Converter](https://github.com/airtaxi/AT-Image-Converter) <sup>`FOSS`</sup>
+- `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `WD` [FaceFusion](https://apps.microsoft.com/detail/9n51zv1t45wr)
 - `WDM` [HEIC Converter - ModernHEIC Converter](https://apps.microsoft.com/detail/9n3r0h3x6gm9)
 - `WDM` [HEIC to JPEG](https://apps.microsoft.com/store/detail/9ntvcmpjm5v3)
