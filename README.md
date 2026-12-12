@@ -244,92 +244,10 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 84 apps that were recently added to list!
+Last 2 apps that were recently added to list!
 
-- `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) <sup>`FOSS`</sup>
-- `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) <sup>`FOSS`</sup>
-- `WDM` [APK Installer](https://github.com/Paving-Base/APK-Installer) <sup>`FOSS`</sup>
-- `WDM` [AppControl Manager](https://github.com/HotCakeX/Harden-Windows-Security) <sup>`FOSS`</sup>
-- `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) <sup>`FOSS`</sup>
-- `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) <sup>`FOSS`</sup>
-- `WDM` [Audio Router](https://github.com/ShortDevelopment/Audio-Router) <sup>`FOSS`</sup>
-- `WDM` `WDA` [Aurequo](https://github.com/tiendungdo12/Aurequo) <sup>`FOSS`</sup>
-- `WDM` [AZMusicDownloader](https://github.com/AZ-Studio-2023/AZMusicDownloader) <sup>`FOSS`</sup>
-- `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) <sup>`FOSS`</sup>
-- `WD` [Better Win Clipboard](https://github.com/uponatime2019/BetterWinClipboard) <sup>`FOSS`</sup>
-- `WDM` [BetterGI](https://github.com/babalae/better-genshin-impact) <sup>`FOSS`</sup>
-- `WDM` [Bing Wallpaper](https://apps.microsoft.com/detail/xpfp7f8rl7mb1w)
-- `WDM` [Blue Archive Auto Script](https://github.com/pur1fying/blue_archive_auto_script) <sup>`FOSS`</sup>
-- `WDM` [Clipboard Inspector](https://github.com/TheJoeFin/clipboard-inspector) <sup>`FOSS`</sup>
-- `WDM` [Clipboard Next](https://github.com/jamesmontemagno/clipboard-next) <sup>`FOSS`</sup>
-- `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) <sup>`FOSS`</sup>
-- `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) <sup>`FOSS`</sup>
-- `WD` [CompInfo](https://github.com/OceanCyanTech/CompInfo) <sup>`FOSS`</sup>
-- `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
-- `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) <sup>`FOSS`</sup>
-- `WDM` [DarkMode 2](https://github.com/Lunova-Studio/DarkMode2) <sup>`FOSS`</sup>
-- `WD` [Diamond DiskMark And SMART](https://github.com/uponatime2019/DiamondDiskMarkAndSMART) <sup>`FOSS`</sup>
-- `WD` [DTran](https://github.com/denbdenb/dTran) <sup>`FOSS`</sup>
-- `WDM` [ErbaiLiveTool](https://github.com/f1shsmell/ErbaiLiveTool) <sup>`FOSS`</sup>
-- `WD` [EricGameLauncher](https://github.com/EricZhang233/EricGameLauncher) <sup>`FOSS`</sup>
-- `WDM` `WDA` [EverythingQuickSearch](https://github.com/PinchToDebug/EverythingQuickSearch) <sup>`FOSS`</sup>
-- `WDM` [ExHyperV](https://github.com/Justsenger/ExHyperV) <sup>`FOSS`</sup>
-- `WDM` [Fairy Kekkai Workshop](https://github.com/Fairy-Oracle-Sanctuary/Fairy-Kekkai-Workshop) <sup>`FOSS`</sup>
-- `WDM` [Fluent Icon Finder](https://github.com/TheJoeFin/Draw-Symbol-Finder) <sup>`FOSS`</sup>
-- `WDM` [Fluent M3U8](https://github.com/zhiyiYo/Fluent-M3U8) <sup>`FOSS`</sup>
-- `WDM` [Fluent Scrobbler](https://github.com/snw-mint/fluent-scrobbler) <sup>`FOSS`</sup>
-- `WDM` [FluentYTDL](https://github.com/SakuraForgot/FluentYTDL) <sup>`FOSS`</sup>
-- `WD` [Flux Reader](https://github.com/lomirus/flux-reader) <sup>`FOSS`</sup>
-- `WDM` [FormatMaster](https://github.com/Gu-0312/FormatMaster-EN) <sup>`FOSS`</sup>
-- `WDM` `WDA` [FufuLauncher](https://github.com/FufuLauncher/FufuLauncher) <sup>`FOSS`</sup>
-- `WD` [Genshin Music Studio](https://github.com/Akinome/genshin-music-studio) <sup>`FOSS`</sup>
-- `WDM` [GoAwayEdge](https://github.com/valnoxy/GoAwayEdge) <sup>`FOSS`</sup>
-- `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) <sup>`FOSS`</sup>
-- `WD` [Inklet](https://github.com/JAD-Apps/Inklet) <sup>`FOSS`</sup>
-- `WD` [iPaint](https://github.com/uponatime2019/iPaint) <sup>`FOSS`</sup>
-- `WDM` [iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) <sup>`FOSS`</sup>
-- `WDM` [IT Admin Toolkit](https://github.com/nkasco/IT-Admin-Toolkit-WinUI) <sup>`FOSS`</sup>
-- `WDM` [IwaraTool](https://github.com/Moeary/IwaraTool) <sup>`FOSS`</sup>
-- `WDM` [Jailbreak Tool](https://github.com/dazhiyi2/jailbreak-tool) <sup>`FOSS`</sup>
-- `WDM` [JASM](https://github.com/Jorixon/JASM) <sup>`FOSS`</sup>
-- `WD` [JBLControl](https://github.com/ffrafat/JBLControl) <sup>`FOSS`</sup>
-- `WDM` [Kanban Files](https://github.com/TheJoeFin/kanban-files) <sup>`FOSS`</sup>
-- `WDM` `WDA` [Koncentro](https://github.com/kun-codes/Koncentro) <sup>`FOSS`</sup>
-- `WDM` [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) <sup>`FOSS`</sup>
-- `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) <sup>`FOSS`</sup>
-- `WDM` [LogLens - Agent Session Viewer](https://apps.microsoft.com/detail/9pdb5kdqgw91)
-- `WDM` [MCSL 2](https://github.com/MCSLTeam/MCSL2) <sup>`FOSS`</sup>
-- `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) <sup>`FOSS`</sup>
-- `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) <sup>`FOSS`</sup>
-- `WD` [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) `📆 Planned` <sup>`FOSS`</sup>
-- `WD` [NotchNook Windows](https://notchnook.win/) `💰`
-- `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) <sup>`FOSS`</sup>
-- `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) <sup>`FOSS`</sup>
-- `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) <sup>`FOSS`</sup>
-- `WDM` [Sakura Launcher GUI](https://github.com/PiDanShouRouZhouXD/Sakura_Launcher_GUI) <sup>`FOSS`</sup>
-- `WDM` [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) <sup>`FOSS`</sup>
-- `WDM` [Services Manager](https://github.com/sky22333/services) <sup>`FOSS`</sup>
-- `WD` [Simple Binance Crypto Charts](https://github.com/uponatime2019/SimpleBinanceCryptoCharts) <sup>`FOSS`</sup>
-- `WD` [Simple SQL Client](https://github.com/uponatime2019/SimpleSQLClient) <sup>`FOSS`</sup>
-- `WDM` [Sleepy Client](https://github.com/RinLit-233-shiroko/sleepy-client) <sup>`FOSS`</sup>
-- `WD` [Stack Solver](https://github.com/VladM7/Stack-Solver) <sup>`FOSS`</sup>
-- `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
-- `WD` [Super Media Suites](https://github.com/uponatime2019/SuperMediaSuites) <sup>`FOSS`</sup>
-- `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) <sup>`FOSS`</sup>
-- `WD` [TiviIPTVPlayer](https://github.com/uponatime2019/TiviIPTVPlayer) <sup>`FOSS`</sup>
-- `WDM` [UFCase](https://github.com/seven-mile/UFCase) <sup>`FOSS`</sup>
-- `WDM` [Universal x86 Tuning Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) <sup>`FOSS`</sup>
-- `WDM` [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) <sup>`FOSS`</sup>
-- `WDM` `WDA` [WaveTools](https://github.com/JamXi233/WaveTools) <sup>`FOSS`</sup>
-- `WD` [Win Power ToolBox](https://github.com/uponatime2019/WinPowerToolBox) <sup>`FOSS`</sup>
-- `WDM` [WinDevUtility](https://github.com/avikeid2007/WinDev-Utility) <sup>`FOSS`</sup>
-- `WD` [WinScreenBrightness](https://github.com/uponatime2019/WinScreenBrightness) <sup>`FOSS`</sup>
-- `WD` [WinWidgetDock](https://github.com/uponatime2019/WinWidgetDock) <sup>`FOSS`</sup>
-- `WDM` [WSL Container Desktop](https://github.com/mhackermsft/wslcontainerdesktop) <sup>`FOSS`</sup>
-- `WDM` [WSL Toolbox](https://github.com/FalconNL93/WslToolbox) <sup>`FOSS`</sup>
-- `WDM` [XJTUToolBox](https://github.com/yan-xiaoo/XJTUToolBox) <sup>`FOSS`</sup>
-- `WDM` `WDA` [ZenlessTools](https://github.com/JamXi233/ZenlessTools) <sup>`FOSS`</sup>
-- `WDM` [ZenNotes](https://github.com/rohankishore/ZenNotes) <sup>`FOSS`</sup>
+- `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
+- `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -860,6 +778,7 @@ Last 84 apps that were recently added to list!
 - `WDM` [PDF Creator from Images](https://apps.microsoft.com/detail/9nxrg1l5rmp6)
 - `WDM` [PDF Editor - Document Tools](https://apps.microsoft.com/detail/9nfxqp51wdfm)
 - `WD` [PDF Jack](https://apps.microsoft.com/store/detail/pdf-jack/9NBLGGH1P3P6)
+- `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [PDF Merger | Reorder Pages | Secure Files](https://apps.microsoft.com/detail/9pdlmtdwkkrn)
 - `WDM` [PDF Splitter / Merger](https://apps.microsoft.com/detail/9n2kgnh5bz8f)
 - `WDM` [PDF.Office Converter](https://apps.microsoft.com/detail/9nw5c7830tnw)
@@ -1569,6 +1488,7 @@ Last 84 apps that were recently added to list!
 - `WDM` [Service Manager](https://github.com/Chr1st1anSzech/Service-Manager) `📆` <sup>`FOSS`</sup>
 - `WDM` [Services Manager](https://github.com/sky22333/services) <sup>`FOSS`</sup>
 - `WDA` [Shelf File Manager & Clipboard - Widbar Widget](https://apps.microsoft.com/detail/9p18qnl4tc4g)
+- `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 - `WDM` [ShowKeyPlus](https://apps.microsoft.com/detail/9pkvzcprx9nv)
 - `WDM` [Simple Icon File Maker](https://apps.microsoft.com/detail/9ns1bm1fb99z) <sup>`FOSS`</sup>
 - `WDM` [Simple Number Converter](https://github.com/B3W/SimpleNumberConverter) <sup>`FOSS`</sup>
