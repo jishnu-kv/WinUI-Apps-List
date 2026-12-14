@@ -1029,6 +1029,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [FCN for Writers](https://apps.microsoft.com/detail/9p28h11ckgwc)
 - `WDM` [File Optimizer](https://apps.microsoft.com/detail/9p322wwxh4d0) `💰`
 - `WDM` [FlowTeX preview beta](https://apps.microsoft.com/detail/9nt79075t86l)
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WDM` [Fluent Stopwatch](https://apps.microsoft.com/detail/9plk7b7qqfz7)
 - `WD` [FluentTaskScheduler](https://github.com/TRGamer-tech/FluentTaskScheduler) <sup>`FOSS`</sup>
 - `WDM` [iCloud](https://apps.microsoft.com/detail/9pktq5699m62)
