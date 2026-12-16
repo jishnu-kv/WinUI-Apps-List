@@ -174,6 +174,7 @@ The following is a curated list of applications designed in alignment with the W
           <li><a href="#steam">Steam</a></li>
           <li><a href="#telegram">Telegram</a></li>
           <li><a href="#vk">VK</a></li>
+          <li><a href="#whatsapp">WhatsApp</a></li>
         </ul>
       </details>
     </li>
@@ -244,10 +245,11 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 2 apps that were recently added to list!
+Last 3 apps that were recently added to list!
 
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -1162,6 +1164,10 @@ Last 2 apps that were recently added to list!
 ### VK
 
 - `WDM` [Laney](https://apps.microsoft.com/detail/9MSPLCXVN1M5)
+
+### WhatsApp
+
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
