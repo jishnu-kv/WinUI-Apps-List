@@ -244,10 +244,11 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 2 apps that were recently added to list!
+Last 3 apps that were recently added to list!
 
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -285,6 +286,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Paperclip by FireCube](https://apps.microsoft.com/detail/9nwk37s35v5t)
 - `WDA` [Perfect Memory](https://apps.microsoft.com/detail/XP9M33WLFS472F)
 - `WDM` [Rodel Agent](https://github.com/Richasy/Rodel.Agent) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 - `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) <sup>`FOSS`</sup>
 - `WDM` [UnoVibe](https://apps.microsoft.com/detail/9mt9hq2n9cnx)
 - `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) <sup>`FOSS`</sup>
