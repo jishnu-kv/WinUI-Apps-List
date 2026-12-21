@@ -1080,6 +1080,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [WindowSill](https://getwindowsill.app/)
 - `WD` [WinUI3 File Search Engine](https://github.com/israel-dryer/WinUI3-File-Search-Engine) <sup>`FOSS`</sup>
 - `WD` [Words come true](https://apps.microsoft.com/detail/9pdz7s5z1zh2)
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
