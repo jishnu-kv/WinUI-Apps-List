@@ -247,6 +247,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 Last 2 apps that were recently added to list!
 
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
@@ -1049,6 +1050,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Pomodoro Timer - Focus](https://apps.microsoft.com/detail/9PCBNR8L2J55) `💰`
 - `WDA` [QuickNav](https://github.com/FrozenAssassine/QuickNav) <sup>`FOSS`</sup>
 - `WD` [QuinSlate](https://github.com/SergeyLukashov/QuinSlate) <sup>`FOSS`</sup>
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Go - Remote Control](https://apps.microsoft.com/detail/9n99j8rgqrcd) `💰`
 - `WDM` [Restless](https://github.com/silentq/Restless) <sup>`FOSS`</sup>
 - `WDM` [S Renamer - Rename Multiple Files and Folders](https://apps.microsoft.com/detail/9npl1hpr5kmb) `💰`
