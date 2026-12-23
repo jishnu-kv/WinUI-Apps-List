@@ -244,9 +244,10 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 2 apps that were recently added to list!
+Last 3 apps that were recently added to list!
 
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
@@ -859,6 +860,7 @@ Last 2 apps that were recently added to list!
 - `WD` [PageFabric](https://apps.microsoft.com/detail/9p170799pf3q)
 - `WD` [Painto](https://github.com/BradleyBao/Painto) <sup>`FOSS`</sup>
 - `WDM` [Plotree](https://github.com/Htkym/Plotree) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc) <!-- logo: https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png -->
 - `WDM` [Sketchable Plus](https://apps.microsoft.com/store/detail/sketchable-plus/9MZZLHTZ5N02)
 - `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
 - `WDM` [Summer](https://github.com/sh0ckj0ckey/Summer) <sup>`FOSS`</sup>
