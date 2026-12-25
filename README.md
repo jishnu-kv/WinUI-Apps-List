@@ -275,25 +275,25 @@ Last 47 apps that were recently added to list!
 - `WDM` [Porthole](https://github.com/celloza/porthole) <sup>`FOSS`</sup>
 - `WDM` [PrintDialogX](https://github.com/Fei-Sheng-Wu/PrintDialogX) <sup>`FOSS`</sup>
 - `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
 - `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 - `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
 - `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
 - `WDM` [Tailscale](https://tailscale.com/download/windows)
 - `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
 - `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
 - `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
 - `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
 - `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 - `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
 - `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
-- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
-- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
-- `WD` [Remio](https://remio.net/?ct=gh-winui)
-- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
