@@ -3,7 +3,7 @@
 The following is a curated list of applications designed in alignment with the Windows 11 design language, whether built with WinUI 3, UWP, WPF, or related frameworks.
 
 <p align="center">
-  <img alt="WinUI Apps List Banner" src="./winui_banner.svg">
+  <img alt="WinUI Apps List Banner" src="./winui_banner.png">
 </p>
 
 <p align="center">
