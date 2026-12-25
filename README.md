@@ -174,6 +174,7 @@ The following is a curated list of applications designed in alignment with the W
           <li><a href="#steam">Steam</a></li>
           <li><a href="#telegram">Telegram</a></li>
           <li><a href="#vk">VK</a></li>
+          <li><a href="#whatsapp">Whatsapp</a></li>
         </ul>
       </details>
     </li>
@@ -244,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 47 apps that were recently added to list!
+Last 51 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -256,6 +257,7 @@ Last 47 apps that were recently added to list!
 - `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
 - `WD` [DocWen](https://github.com/ZHYX91/docwen) <sup>`FOSS`</sup>
 - `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WDM` [FluentSetup](https://github.com/TIANLI0/FluentSetup) <sup>`FOSS`</sup>
 - `WDM` [FluentTweaker](https://github.com/builtbybel/FluentTweaker)
 - `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
@@ -286,6 +288,7 @@ Last 47 apps that were recently added to list!
 - `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
 - `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
 - `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
 - `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
 - `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
@@ -293,6 +296,7 @@ Last 47 apps that were recently added to list!
 - `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 - `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
 - `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
@@ -1102,6 +1106,7 @@ Last 47 apps that were recently added to list!
 - `WDM` [FCN for Writers](https://apps.microsoft.com/detail/9p28h11ckgwc)
 - `WDM` [File Optimizer](https://apps.microsoft.com/detail/9p322wwxh4d0) `💰`
 - `WDM` [FlowTeX preview beta](https://apps.microsoft.com/detail/9nt79075t86l)
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WDM` [Fluent Stopwatch](https://apps.microsoft.com/detail/9plk7b7qqfz7)
 - `WD` [FluentTaskScheduler](https://github.com/TRGamer-tech/FluentTaskScheduler) <sup>`FOSS`</sup>
 - `WDM` [iCloud](https://apps.microsoft.com/detail/9pktq5699m62)
@@ -1242,6 +1247,11 @@ Last 47 apps that were recently added to list!
 ### VK
 
 - `WDM` [Laney](https://apps.microsoft.com/detail/9MSPLCXVN1M5)
+
+### WhatsApp
+
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
+
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -1625,6 +1635,7 @@ Last 47 apps that were recently added to list!
 - `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
 - `WD` [VolumeCtrl - Control App Volume](https://apps.microsoft.com/detail/9p5t8mc7nhsm)
 - `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
 - `WDM` [Wake on LAN](https://apps.microsoft.com/detail/9N0JJ4VHZ6X5)
 - `WDA` [Watt Toolkit](https://apps.microsoft.com/detail/9mtcfhs560ng)
 - `WDM` [Wave Link 3.0](https://www.elgato.com/ww/en/s/downloads?filter=beta) `📆`
