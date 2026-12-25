@@ -7,8 +7,8 @@ The following is a curated list of applications designed in alignment with the W
 </p>
 
 <p align="center">
-  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/stargazers"><img src="https://img.shields.io/github/stars/jishnu-kv/WinUI-Apps-List?style=for-the-badge&logo=github" alt="Stars"></a>
-  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/commits/main"><img src="https://img.shields.io/github/last-commit/jishnu-kv/WinUI-Apps-List?style=for-the-badge" alt="Last commit"></a>
+  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/stargazers"><img src="https://img.shields.io/github/stars/omegion3/WinUI-Apps-List?style=for-the-badge&logo=github" alt="Stars"></a>
+  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/commits/main"><img src="https://img.shields.io/github/last-commit/omegion3/WinUI-Apps-List?style=for-the-badge" alt="Last commit"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs welcome"></a>
 </p>
 
