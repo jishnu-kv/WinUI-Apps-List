@@ -1210,6 +1210,7 @@ Last 47 apps that were recently added to list!
 ### Bluesky
 
 - `WDM` [Darksky (Preview)](https://apps.microsoft.com/detail/9np22dtfscts) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` [Traysky](https://github.com/Tray-Land/traysky) <sup>`FOSS`</sup>
 
 ### Discord
