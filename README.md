@@ -3,12 +3,12 @@
 The following is a curated list of applications designed in alignment with the Windows 11 design language, whether built with WinUI 3, UWP, WPF, or related frameworks.
 
 <p align="center">
-  <img alt="WinUI Apps List Banner" src="./winui_banner.svg">
+  <img alt="WinUI Apps List Banner" src="./winui_banner.png">
 </p>
 
 <p align="center">
-  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/stargazers"><img src="https://img.shields.io/github/stars/jishnu-kv/WinUI-Apps-List?style=for-the-badge&logo=github" alt="Stars"></a>
-  <a href="https://github.com/jishnu-kv/WinUI-Apps-List/commits/main"><img src="https://img.shields.io/github/last-commit/jishnu-kv/WinUI-Apps-List?style=for-the-badge" alt="Last commit"></a>
+  <a href="https://github.com/omegion3/WinUI-Apps-List/stargazers"><img src="https://img.shields.io/github/stars/omegion3/WinUI-Apps-List?style=for-the-badge&logo=github" alt="Stars"></a>
+  <a href="https://github.com/omegion3/WinUI-Apps-List/commits/main"><img src="https://img.shields.io/github/last-commit/omegion3/WinUI-Apps-List?style=for-the-badge" alt="Last commit"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs welcome"></a>
 </p>
 
@@ -174,6 +174,7 @@ The following is a curated list of applications designed in alignment with the W
           <li><a href="#steam">Steam</a></li>
           <li><a href="#telegram">Telegram</a></li>
           <li><a href="#vk">VK</a></li>
+          <li><a href="#whatsapp">Whatsapp</a></li>
         </ul>
       </details>
     </li>
@@ -244,10 +245,59 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 2 apps that were recently added to list!
+Last 51 apps that were recently added to list!
 
+- `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
+- `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
+- `WD` [Camera Watermark](https://github.com/qianchuan0124/camera-water-mark) <sup>`FOSS`</sup>
+- `WDM` [CanvasMind](https://github.com/martin98-afk/CanvasMind) <sup>`FOSS`</sup>
+- `WDM` [Claude Usage for Windows](https://github.com/sr-kai/claudeusagewin) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
+- `WDM` [Comrade](https://github.com/antoniovazquezblanco/Comrade) <sup>`FOSS`</sup>
+- `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
+- `WD` [DocWen](https://github.com/ZHYX91/docwen) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
+- `WDM` [FluentSetup](https://github.com/TIANLI0/FluentSetup) <sup>`FOSS`</sup>
+- `WDM` [FluentTweaker](https://github.com/builtbybel/FluentTweaker)
+- `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) <sup>`FOSS`</sup>
+- `WDM` [GuanLan](https://github.com/48645970/guanlan) <sup>`FOSS`</sup>
+- `WDM` [HDREZKA](https://github.com/eddinwork/HDREZKA) <sup>`FOSS`</sup>
+- `WDM` [Hermes Desktop](https://github.com/RedWoodOG/Hermes-Desktop)
+- `WDM` [Integrated Mod Manager](https://github.com/uyujkk/Integrated_Mod_Manager) <sup>`FOSS`</sup>
+- `WD` `🎨` [KeePass Fluent Theme](https://github.com/WestMc002/KeePass-Fluent-Theme) <sup>`FOSS`</sup>
+- `WDM` [Lyric2TTML](https://github.com/6hdj/lrc-ttml) <sup>`FOSS`</sup>
+- `WDM` [Momoka](https://github.com/cudamin/Momoka) <sup>`FOSS`</sup>
+- `WDA` [mpvw](https://github.com/ikas-mc/mpv-winui-player) <sup>`FOSS`</sup>
+- `WDM` [MV2 Launcher](https://github.com/onlytrisdev/chrome-enable-mv2)
+- `WD` [Nlight](https://github.com/brandonzorn/Nlight) <sup>`FOSS`</sup>
+- `WDM` [OmenXHub](https://github.com/MasonDye/OmenXHub) <sup>`FOSS`</sup>
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
+- `WDM` [Porthole](https://github.com/celloza/porthole) <sup>`FOSS`</sup>
+- `WDM` [PrintDialogX](https://github.com/Fei-Sheng-Wu/PrintDialogX) <sup>`FOSS`</sup>
+- `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
+- `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
+- `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
+- `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
+- `WDM` [Tailscale](https://tailscale.com/download/windows)
+- `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
+- `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
+- `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
+- `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
+- `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
+- `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
+- `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
+- `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
+- `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -277,6 +327,7 @@ Last 2 apps that were recently added to list!
 - `WDA` [GitHub Copilot Taskbar GUI](https://github.com/sirredbeard/ghcopilot-taskbar-gui) <sup>`FOSS`</sup> `❎`
 - `WD` [GPT Labs](https://github.com/mnikonov/gpt-labs) <sup>`FOSS`</sup>
 - `WD` [Harness.WinUI](https://github.com/breezy89757/Harness.WinUI) <sup>`FOSS`</sup>
+- `WDM` [Hermes Desktop](https://github.com/RedWoodOG/Hermes-Desktop)
 - `WDM` [KaiROS AI](https://github.com/avikeid2007/KaiROS-AI) <sup>`FOSS`</sup>
 - `WDM` [Llama App](https://github.com/ggml-org/Llama-Windows) <sup>`FOSS`</sup>
 - `WD` [Lucky](https://github.com/Guts444/Lucky) <sup>`FOSS`</sup>
@@ -285,6 +336,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Paperclip by FireCube](https://apps.microsoft.com/detail/9nwk37s35v5t)
 - `WDA` [Perfect Memory](https://apps.microsoft.com/detail/XP9M33WLFS472F)
 - `WDM` [Rodel Agent](https://github.com/Richasy/Rodel.Agent) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 - `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) <sup>`FOSS`</sup>
 - `WDM` [UnoVibe](https://apps.microsoft.com/detail/9mt9hq2n9cnx)
 - `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) <sup>`FOSS`</sup>
@@ -300,6 +352,7 @@ Last 2 apps that were recently added to list!
 - `WD` [AiLogAnalyzer](https://github.com/smartzan63/AiLogAnalyzer) <sup>`FOSS`</sup>
 - `WDM` `WDA` [Aurequo](https://github.com/tiendungdo12/Aurequo) <sup>`FOSS`</sup>
 - `WDM` [AUTOVID](https://apps.microsoft.com/detail/9n4z3q5n10qr)
+- `WDM` [CanvasMind](https://github.com/martin98-afk/CanvasMind) <sup>`FOSS`</sup>
 - `WDM` [Interviewer Copilot](https://apps.microsoft.com/detail/9pjvpmsb6gvh)
 - `WDM` [Jailbreak Tool](https://github.com/dazhiyi2/jailbreak-tool) <sup>`FOSS`</sup>
 - `WDM` [NAI Utility Tool](https://github.com/Aeka0/NAI-Utility-Tool) <sup>`FOSS`</sup>
@@ -315,6 +368,7 @@ Last 2 apps that were recently added to list!
 ### Usage Tracker
 
 - `WDA` [AI Usage Monitor & Switcher](https://github.com/airtaxi/AI-Usage-Monitor-and-Switcher) <sup>`FOSS`</sup>
+- `WDM` [Claude Usage for Windows](https://github.com/sr-kai/claudeusagewin) <sup>`FOSS`</sup>
 - `WD` [Codex Beacon](https://github.com/hurmuri/codex-beacon) <sup>`FOSS`</sup>
 - `WD` [CodexBar](https://github.com/dontcallmejames/CodexBar-Windows) <sup>`FOSS`</sup>
 - `WD` [CodexBarWin](https://github.com/nek0der/CodexBarWin) <sup>`FOSS`</sup>
@@ -331,6 +385,7 @@ Last 2 apps that were recently added to list!
 - `WD` [EzManga](https://github.com/uponatime2019/EzManga) <sup>`FOSS`</sup>
 - `WD` [Fanficly](https://github.com/yennster/fanficly) <sup>`FOSS`</sup>
 - `WDM` [Rulia - Manga Reader](https://apps.microsoft.com/detail/9mvvlrzwrxx8)
+- `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [Yukari - Comic Manager/Reader](https://github.com/Yukari-App/Yukari) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
@@ -385,6 +440,7 @@ Last 2 apps that were recently added to list!
 - `WD` [CFTools for Windows](https://github.com/investblog/cftools-win) <sup>`FOSS`</sup>
 - `WD` [Codly Snippet Manager](https://apps.microsoft.com/detail/9pgpg8pcf2f9) `💰`
 - `WDM` [Colors.Rainbow](https://github.com/sh0ckj0ckey/Colors.Rainbow) <sup>`FOSS`</sup>
+- `WDM` [Comrade](https://github.com/antoniovazquezblanco/Comrade) <sup>`FOSS`</sup>
 - `WD` [ConTeXt IDE](https://github.com/WelterDevelopment/ConTeXt-IDE-WinUI) <sup>`FOSS`</sup>
 - `WDM` [cryptex-uwp](https://apps.microsoft.com/detail/9nzl3qbdsrp5)
 - `WDM` [DbToys](https://github.com/NeilQ/DbToys) <sup>`FOSS`</sup>
@@ -400,6 +456,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Fluent DevTools](https://apps.microsoft.com/detail/9pphsnsg9tdt)
 - `WDM` [Fluent Icon Finder](https://github.com/TheJoeFin/Draw-Symbol-Finder) <sup>`FOSS`</sup>
 - `WD` [FluentHub](https://github.com/0x5bfa/FluentHub) <sup>`FOSS`</sup>
+- `WDM` [FluentSetup](https://github.com/TIANLI0/FluentSetup) <sup>`FOSS`</sup>
 - `WDM` [Foundry OSD](https://github.com/foundry-osd/foundry) <sup>`FOSS`</sup>
 - `WD` [gclo - Git Clone Large Organizations](https://github.com/KofTwentyTwo/gclo) <sup>`FOSS`</sup>
 - `WDM` [GitHubToDo](https://github.com/dotMorten/GitHubToDo) <sup>`FOSS`</sup>
@@ -425,6 +482,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Offline Insider Enroll](https://apps.microsoft.com/detail/9pd1qwvk1xpf)
 - `WDM` [PaletteNet](https://github.com/tmk907/PaletteNet) <sup>`FOSS`</sup>
 - `WDM` [PaqetFire](https://github.com/4H1R/paqetfire) <sup>`FOSS`</sup>
+- `WDM` [Porthole](https://github.com/celloza/porthole) <sup>`FOSS`</sup>
 - `WD` [PreLaunchTaskr](https://github.com/SuGar0218/PreLaunchTaskr) <sup>`FOSS`</sup>
 - `WDM` [PyQt Fluent Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) <sup>`FOSS`</sup>
 - `WD` [QTWin11](https://github.com/witalihirsch/QTWin11) <sup>`FOSS`</sup>
@@ -456,9 +514,11 @@ Last 2 apps that were recently added to list!
 - `WD` [Xaml Diff](https://apps.microsoft.com/detail/9nblggh63p3x)
 - `WD` [XAML Lab](https://github.com/WindowsNT/XAML-Lab) <sup>`FOSS`</sup>
 - `WD` [XAML Path Icons](https://apps.microsoft.com/detail/9mtbnqsz9nz9)
+- `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WDM` [Xiyi ViVeTool GUI](https://apps.microsoft.com/detail/9p1bw5wb82mh) `💰`
 - `WDM` [YAML Hub](https://apps.microsoft.com/detail/9p75wcwvlxqn) `💰`
 - `WDA` [Zapret Mirrly Gui](https://github.com/joycecurcirt539-dot/zapret-mirrly-gui) <sup>`FOSS`</sup>
+- `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -478,6 +538,7 @@ Last 2 apps that were recently added to list!
 - `WD` [FlyTorrent](https://apps.microsoft.com/detail/9n1zz68cq350)
 - `WDA` [OpenNet](https://github.com/hoshiizumiya/OpenNet) <sup>`FOSS`</sup>
 - `WDM` [qBitTorrent-Fluent theme](https://github.com/witalihirsch/qBitTorrent-fluent-theme) <sup>`FOSS`</sup>
+- `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
 - `WD` [Wintor - Torrent Client](https://apps.microsoft.com/detail/9p7p2dh9p4xn) <sup>`FOSS`</sup>
 - `WDM` [WinTorrent](https://apps.microsoft.com/detail/9nq9vf309dn6)
 - `WDM` [youTorrent](https://apps.microsoft.com/detail/9p2qmbvqrcfn)
@@ -541,6 +602,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [AirPlayReceiver: Screen Mirroring & Streaming](https://apps.microsoft.com/detail/9n4xf19xfjd8)
 - `WDM` [DLNA Receiver & Player](https://apps.microsoft.com/detail/9npwbh9htstw)
 - `WD` [MouseLink](https://apps.microsoft.com/detail/xpffzbsvfp53j6)
+- `WD` [Nlight](https://github.com/brandonzorn/Nlight) <sup>`FOSS`</sup>
 - `WDM` [ShortyMath (Preview)](https://apps.microsoft.com/detail/9mt1094rw8fg)
 
 ## 📁 File Manager
@@ -563,6 +625,7 @@ Last 2 apps that were recently added to list!
 
 - `WDM` [BitWallpaper](https://github.com/torum/BitWallpaper) <sup>`FOSS`</sup>
 - `WD` [earmark](https://github.com/williamckha/earmark) `📅 Planned` <sup>`FOSS`</sup>
+- `WDM` [GuanLan](https://github.com/48645970/guanlan) <sup>`FOSS`</sup>
 - `WD` [MyMoney](https://github.com/jm6271/MyMoney) <sup>`FOSS`</sup> `❎`
 - `WDM` [Recurrents](https://apps.microsoft.com/detail/9n5mjt8g06kc)
 - `WD` [Simple Binance Crypto Charts](https://github.com/uponatime2019/SimpleBinanceCryptoCharts) <sup>`FOSS`</sup>
@@ -603,6 +666,7 @@ Last 2 apps that were recently added to list!
 - `WD` [GenshinSwitch](https://github.com/GenshinMatrix/genshin-switch) <sup>`FOSS`</sup> `❎`
 - `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) <sup>`FOSS`</sup>
 - `WDM` [Handheld Companion](https://github.com/Valkirie/HandheldCompanion) <sup>`FOSS`</sup>
+- `WDM` [Integrated Mod Manager](https://github.com/uyujkk/Integrated_Mod_Manager) <sup>`FOSS`</sup>
 - `WDM` [JASM](https://github.com/Jorixon/JASM) <sup>`FOSS`</sup>
 - `WD` [ky3-Launcher](https://github.com/ky3-studio/ky3-Launcher) <sup>`FOSS`</sup>
 - `WDM` [March7thAssistant](https://github.com/moesnow/March7thAssistant) <sup>`FOSS`</sup>
@@ -630,6 +694,7 @@ Last 2 apps that were recently added to list!
 - `WD` [SteamPulse](https://github.com/AmirMahdaviAM/SteamPulse) <sup>`FOSS`</sup>
 - `WDA` [Vanilla-RTX-App](https://github.com/Vanilla-RTX/Vanilla-RTX-App) <sup>`FOSS`</sup>
 - `WD` [Versatile](https://github.com/VersatileProject/Versatile) <sup>`FOSS`</sup>
+- `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
 - `WDM` `WDA` [WaveTools](https://github.com/JamXi233/WaveTools) <sup>`FOSS`</sup>
 - `WDM` [XianYuLauncher](https://apps.microsoft.com/detail/9pcnpgl7j6ks) <sup>`FOSS`</sup>
 - `WDM` `WDA` [ZenlessTools](https://github.com/JamXi233/ZenlessTools) <sup>`FOSS`</sup>
@@ -652,6 +717,7 @@ Last 2 apps that were recently added to list!
 
 #### Viewers
 
+- `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
 - `WDM` [Image Viewer](https://github.com/dragonofmercy/image-viewer) <sup>`FOSS`</sup>
 - `WDM` [Luma HDR Photo Viewer](https://github.com/lueluelue12138/luma-hdr-photo-viewer) <sup>`FOSS`</sup>
 - `WDM` [Piktosaur](https://github.com/Bloomca/Piktosaur) <sup>`FOSS`</sup>
@@ -665,6 +731,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [ArtWork](https://github.com/ghost1372/ArtWork) <sup>`FOSS`</sup>
 - `WDM` [ArtWorks](https://apps.microsoft.com/detail/9n5l51xtrj19)
 - `WD` [AT-Image-Converter](https://github.com/airtaxi/AT-Image-Converter) <sup>`FOSS`</sup>
+- `WD` [Camera Watermark](https://github.com/qianchuan0124/camera-water-mark) <sup>`FOSS`</sup>
 - `WDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `WD` [FaceFusion](https://apps.microsoft.com/detail/9n51zv1t45wr)
 - `WDM` [HEIC Converter - ModernHEIC Converter](https://apps.microsoft.com/detail/9n3r0h3x6gm9)
@@ -746,6 +813,7 @@ Last 2 apps that were recently added to list!
 - `WD` [EqSoundPlayer](https://github.com/uponatime2019/EqSoundPlayer) <sup>`FOSS`</sup>
 - `WDM` [HotLyric](https://apps.microsoft.com/detail/9mxffhvqvbv9) <sup>`FOSS`</sup>
 - `WD` [JBLControl](https://github.com/ffrafat/JBLControl) <sup>`FOSS`</sup>
+- `WDM` [Lyric2TTML](https://github.com/6hdj/lrc-ttml) <sup>`FOSS`</sup>
 - `WDM` [LyricEase](https://install.appcenter.ms/users/brandonw3612/apps/lyricease/distribution_groups/public)
 - `WDA` [Lyricod](https://github.com/Indarkdust/Lyricod-App) <sup>`FOSS`</sup>
 - `WD` [PodcastChapterEditor](https://github.com/snivets/PodcastChapterEditor) <sup>`FOSS`</sup>
@@ -802,20 +870,26 @@ Last 2 apps that were recently added to list!
 - `WDM` [DVD Player - Play DVD](https://apps.microsoft.com/detail/9pc9t9bsqklt)
 - `WD` [Easy Floating Player](https://apps.microsoft.com/detail/9p7sgjjdshj9)
 - `WD` [JustPlayer](https://apps.microsoft.com/detail/9n8s5j8lk420)
+- `WDA` [mpvw](https://github.com/ikas-mc/mpv-winui-player) <sup>`FOSS`</sup>
 - `WDM` [Netease Filmly](https://bmh.163.com/) `📆`
 - `WDA` [Player for Media](https://apps.microsoft.com/detail/9pjrlgb4n2ss)
 - `WDM` [Rise Media Player](https://github.com/theimpactfulcompany/Rise-Media-Player) <sup>`FOSS`</sup>
 - `WDM` [Rodel Player](https://apps.microsoft.com/detail/9nb0h051m4v4) `📆`
 - `WDM` [Screenbox](https://github.com/huynhsontung/Screenbox/) <sup>`FOSS`</sup>
+- `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
 
 #### Streaming
 
 - `WDM` [Apple TV](https://apps.microsoft.com/detail/9nm4t8b9jqz1)
 - `WDA` [FluentFin](https://github.com/insomniachi/FluentFin) <sup>`FOSS`</sup>
+- `WDM` [HDREZKA](https://github.com/eddinwork/HDREZKA) <sup>`FOSS`</sup>
 - `WDM` [HyPlayer](https://github.com/HyPlayer/HyPlayer) <sup>`FOSS`</sup>
 - `WDM` [Kinema](https://github.com/kinema-app/kinema)
+- `WDM` [Momoka](https://github.com/cudamin/Momoka) <sup>`FOSS`</sup>
 - `WDM` [MovTv](https://apps.microsoft.com/detail/9ns64tczr3w9)
 - `WD` [SmoothTube](https://apps.microsoft.com/detail/9p5gngw9n606)
+- `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
+- `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
 
 #### Tracking
 
@@ -850,6 +924,7 @@ Last 2 apps that were recently added to list!
 
 ## 💠 Multimedia & Design
 
+- `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` [Camo](https://camo.com/studio)
 - `WDM` [Character Map UWP](https://github.com/character-map-uwp/Character-Map-UWP) <sup>`FOSS`</sup>
 - `WDM` [Fluent Emoji Gallery](https://github.com/michalleptuch/fluent-emoji-gallery)
@@ -859,6 +934,7 @@ Last 2 apps that were recently added to list!
 - `WD` [PageFabric](https://apps.microsoft.com/detail/9p170799pf3q)
 - `WD` [Painto](https://github.com/BradleyBao/Painto) <sup>`FOSS`</sup>
 - `WDM` [Plotree](https://github.com/Htkym/Plotree) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc) <!-- logo: https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png -->
 - `WDM` [Sketchable Plus](https://apps.microsoft.com/store/detail/sketchable-plus/9MZZLHTZ5N02)
 - `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
 - `WDM` [Summer](https://github.com/sh0ckj0ckey/Summer) <sup>`FOSS`</sup>
@@ -1024,11 +1100,13 @@ Last 2 apps that were recently added to list!
 - `WDM` [Clipboard Canvas](https://apps.microsoft.com/detail/9nn2nzg8rltb)
 - `WDM` [Control A](https://apps.microsoft.com/detail/9pb9sl4vbwd2)
 - `WDM` [CtrlHelp](https://apps.microsoft.com/detail/9mvpjxnskdrr)
+- `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
 - `WD` [Easy Document Office](https://apps.microsoft.com/detail/9nsq7m2g3n0g)
 - `WD` [EasyHome3D](https://github.com/uponatime2019/EasyHome3D) <sup>`FOSS`</sup>
 - `WDM` [FCN for Writers](https://apps.microsoft.com/detail/9p28h11ckgwc)
 - `WDM` [File Optimizer](https://apps.microsoft.com/detail/9p322wwxh4d0) `💰`
 - `WDM` [FlowTeX preview beta](https://apps.microsoft.com/detail/9nt79075t86l)
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WDM` [Fluent Stopwatch](https://apps.microsoft.com/detail/9plk7b7qqfz7)
 - `WD` [FluentTaskScheduler](https://github.com/TRGamer-tech/FluentTaskScheduler) <sup>`FOSS`</sup>
 - `WDM` [iCloud](https://apps.microsoft.com/detail/9pktq5699m62)
@@ -1049,12 +1127,14 @@ Last 2 apps that were recently added to list!
 - `WDM` [Pomodoro Timer - Focus](https://apps.microsoft.com/detail/9PCBNR8L2J55) `💰`
 - `WDA` [QuickNav](https://github.com/FrozenAssassine/QuickNav) <sup>`FOSS`</sup>
 - `WD` [QuinSlate](https://github.com/SergeyLukashov/QuinSlate) <sup>`FOSS`</sup>
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Go - Remote Control](https://apps.microsoft.com/detail/9n99j8rgqrcd) `💰`
 - `WDM` [Restless](https://github.com/silentq/Restless) <sup>`FOSS`</sup>
 - `WDM` [S Renamer - Rename Multiple Files and Folders](https://apps.microsoft.com/detail/9npl1hpr5kmb) `💰`
 - `WDM` [Shapr3D](https://apps.microsoft.com/detail/9n4k9qfv4xfc)
 - `WDM` [SharpTimer](https://github.com/huizhiLLL/SharpTimer) <sup>`FOSS`</sup>
 - `WDM` [Shortcuts Center](https://apps.microsoft.com/detail/9nfx8mmvg9x6)
+- `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
 - `WDM` [SillClip](https://github.com/BENZOOgataga/SillClip) <sup>`FOSS`</sup>
 - `WDM` [SimpleCadViewer](https://github.com/uponatime2019/SimpleCadViewer) <sup>`FOSS`</sup>
 - `WDM` [Smart Guid Tools](https://apps.microsoft.com/detail/9mz6d40n19tm)
@@ -1080,6 +1160,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [WindowSill](https://getwindowsill.app/)
 - `WD` [WinUI3 File Search Engine](https://github.com/israel-dryer/WinUI3-File-Search-Engine) <sup>`FOSS`</sup>
 - `WD` [Words come true](https://apps.microsoft.com/detail/9pdz7s5z1zh2)
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -1098,6 +1179,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Cyber Vault](https://github.com/affan-ch/Cyber-Vault-Desktop-Offline) <sup>`FOSS`</sup>
 - `WDM` [EasePass](https://github.com/FrozenAssassine/EasePass) <sup>`FOSS`</sup>
 - `WDM` [Honeypot](https://github.com/sh0ckj0ckey/Honeypot) <sup>`FOSS`</sup>
+- `WD` `🎨` [KeePass Fluent Theme](https://github.com/WestMc002/KeePass-Fluent-Theme) <sup>`FOSS`</sup>
 - `WDM` [Orayo](https://github.com/barkure/Orayo) <sup>`FOSS`</sup> `❎`
 - `WDM` [Passify](https://github.com/AhmedDevEG/Passify)
 - `WM` [Pass11](https://github.com/LawOff/Pass11) <sup>`FOSS`</sup>
@@ -1108,7 +1190,9 @@ Last 2 apps that were recently added to list!
 ### VPN
 
 - `WD` [Atoll VPN](https://github.com/kaoshipaws/atollvpn)
+- `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
 - `WD` [Proton VPN](https://github.com/ProtonVPN/win-app) <sup>`FOSS`</sup>
+- `WDM` [Tailscale](https://tailscale.com/download/windows)
 - `WDM` [Tailscale Client](https://github.com/uwu/tailscale-client) <sup>`FOSS`</sup>
 
 ### Other
@@ -1132,6 +1216,7 @@ Last 2 apps that were recently added to list!
 ### Bluesky
 
 - `WDM` [Darksky (Preview)](https://apps.microsoft.com/detail/9np22dtfscts) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` [Traysky](https://github.com/Tray-Land/traysky) <sup>`FOSS`</sup>
 
 ### Discord
@@ -1163,6 +1248,11 @@ Last 2 apps that were recently added to list!
 
 - `WDM` [Laney](https://apps.microsoft.com/detail/9MSPLCXVN1M5)
 
+### WhatsApp
+
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
+
+
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
 ## 💻 System
@@ -1173,6 +1263,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [CalcX - Advanced graphical calculator](https://apps.microsoft.com/detail/9mx92vg2g7ns) `💰`
 - `WDM` [Fluent Math](https://github.com/cechout/fluent-math) <sup>`FOSS`</sup>
 - `WDM` [Lamina](https://github.com/Chill-Astro/Lamina-Calculator) <sup>`FOSS`</sup>
+- `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
 - `WDA` [Trayulator](https://github.com/Tray-Land/trayulator) <sup>`FOSS`</sup>
 - `WDM` [Windows Calculator](https://github.com/Microsoft/calculator) <sup>`FOSS`</sup>
 
@@ -1187,6 +1278,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [NockMon](https://github.com/nockawa/NockMon) <sup>`FOSS`</sup>
 - `WD` [PingBoard](https://github.com/hkrob/PingBoard) <sup>`FOSS`</sup>
 - `WDA` [ProcView](https://apps.microsoft.com/detail/9mx5ggzckjp7)
+- `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
 - `WD` [Pulse Windows](https://github.com/charles-forsyth/pulse-windows) <sup>`FOSS`</sup>
 - `WDM` [Radiograph](https://apps.microsoft.com/store/detail/radiograph/9NH1P86H06CG)
 - `WD` [Specs Analysis (Beta)](https://apps.microsoft.com/store/detail/specs-analysis-beta/9WZDNCRDGX54)
@@ -1209,6 +1301,7 @@ Last 2 apps that were recently added to list!
 - `WD` [Duplicates Cleaner](https://apps.microsoft.com/store/detail/duplicates-cleaner/9PMXPZ18CZ49)
 - `WDM` [EvolveOS Optimizer](https://github.com/EvolveOS-Software/EvolveOS_Optimizer_V3.0) <sup>`FOSS`</sup>
 - `WDM` [FluentCleaner](https://github.com/builtbybel/FluentCleaner) <sup>`FOSS`</sup>
+- `WDM` [FluentTweaker](https://github.com/builtbybel/FluentTweaker)
 - `WDM` [FormatDiskPro](https://github.com/xfiberex/FormatDiskPro) <sup>`FOSS`</sup>
 - `WDM` [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) <sup>`FOSS`</sup>
 - `WDM` [PC Junk Cleaner](https://apps.microsoft.com/detail/9pj4qz6t6942) `💰`
@@ -1227,6 +1320,7 @@ Last 2 apps that were recently added to list!
 - `WD` [Auto Translate Clipboard](https://github.com/hasoftware/Auto-Translate-Clipboard) <sup>`FOSS`</sup>
 - `WD` [Dream Translate PO](https://github.com/TypeDreamMoon/DreamTranslatePO) <sup>`FOSS`</sup>
 - `WD` [DTran](https://github.com/denbdenb/dTran) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
 - `WDM` [Flint](https://github.com/sh0ckj0ckey/Flint) <sup>`FOSS`</sup>
 - `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) <sup>`FOSS`</sup>
 - `WDM` [MagicTranslate: Simple translator](https://apps.microsoft.com/store/detail/magictranslate-simple-translator/9NGB2P0TSMBF) `💰`
@@ -1276,6 +1370,7 @@ Last 2 apps that were recently added to list!
 - `WDA` [Battery Flyout](https://apps.microsoft.com/detail/9nntd8s7rmjv)
 - `WD` [Beanotch Dock](https://github.com/giankbr/beanotch-dock) <sup>`FOSS`</sup>
 - `WD` [Better Win Clipboard](https://github.com/uponatime2019/BetterWinClipboard) <sup>`FOSS`</sup>
+- `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
 - `WDM` [Blip](https://blip.net/)
 - `WD` [Bluetooth Audio Codec](https://github.com/A-BenLi06/Bluetooth-Audio-Codec-Viewer-WinUI3) <sup>`FOSS`</sup>
 - `WDM` [BLuetooth Battery Level](https://apps.microsoft.com/store/detail/bluetooth-battery-level/9P2RFZSB04G2)
@@ -1311,6 +1406,7 @@ Last 2 apps that were recently added to list!
 - `WD` [DispEx](https://github.com/AlexG-4W/DispEx) <sup>`FOSS`</sup>
 - `WDM` [DisplayScan - View Monitor Info](https://apps.microsoft.com/detail/9pbxflwnzflv) `💰`
 - `WD` [Document Scan](https://apps.microsoft.com/detail/9pgt3fkjzbr9)
+- `WD` [DocWen](https://github.com/ZHYX91/docwen) <sup>`FOSS`</sup>
 - `WDM` [Droid Transfer](https://apps.microsoft.com/detail/9p77nqgzmg1c)
 - `WDM` [Dropshelf](https://apps.microsoft.com/store/detail/dropshelf/9MZPC6P14L7N)
 - `WD` [Dusk Control](https://github.com/stabldev/dusk-control) <sup>`FOSS`</sup>
@@ -1348,6 +1444,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Fluentver](https://github.com/Tech5G5G/Fluentver) <sup>`FOSS`</sup>
 - `WD` [Fluestic](https://apps.microsoft.com/detail/9pm0lqz0cwsp)
 - `WDM` [Fluver](https://apps.microsoft.com/detail/9n3lmss7xl2k)
+- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) <sup>`FOSS`</sup>
 - `WD` [FocusPocus](https://github.com/ezenwa/FocusPocus) <sup>`FOSS`</sup>
 - `WDM` [FolderRewind](https://github.com/Leafuke/FolderRewind) <sup>`FOSS`</sup>
 - `WDM` [Fontager](https://github.com/ysfemreAlbyrk/Fontager) <sup>`FOSS`</sup>
@@ -1415,6 +1512,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [Mouse Jump - Move Mouse to Screen](https://apps.microsoft.com/detail/9pb4nvrt0vtp) `💰`
 - `WDA` [MouseClicker](https://github.com/kavoye/MouseClicker) <sup>`FOSS`</sup>
 - `WD` [MtTownAll](https://github.com/torum/MtTownAll) <sup>`FOSS`</sup>
+- `WDM` [MV2 Launcher](https://github.com/onlytrisdev/chrome-enable-mv2)
 - `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) <sup>`FOSS`</sup>
 - `WDM` [MyPhone](https://github.com/BestOwl/MyPhone) <sup>`FOSS`</sup>
 - `WD` [MyTikTokBackup](https://github.com/tmk907/MyTikTokBackup) <sup>`FOSS`</sup>
@@ -1429,6 +1527,7 @@ Last 2 apps that were recently added to list!
 - `WD` [Notification Reader](https://github.com/Sudan-Dhungana/NotificationReader-WinUIApp) <sup>`FOSS`</sup>
 - `WD` [NvwUpd](https://github.com/zlicdt/nvwupd) <sup>`FOSS`</sup>
 - `WDM` [OmenFlow](https://github.com/yunusemreyl/omen-space-windows) <sup>`FOSS`</sup>
+- `WDM` [OmenXHub](https://github.com/MasonDye/OmenXHub) <sup>`FOSS`</sup>
 - `WD` [OpenQCY Desktop](https://github.com/GiorgioRafael/OpenQCY-Desktop) <sup>`FOSS`</sup>
 - `WDM` [OpenSense](https://github.com/archivesteak/opensense) <sup>`FOSS`</sup>
 - `WD` [PaimonTray](https://apps.microsoft.com/detail/9PP6PJDDRNRZ) <sup>`FOSS`</sup>
@@ -1448,6 +1547,7 @@ Last 2 apps that were recently added to list!
 - `WDM` [PowerToolbox](https://apps.microsoft.com/detail/9MV67V21H386) <sup>`FOSS`</sup>
 - `WD` [PPTXLocker - Presentation File Locker](https://apps.microsoft.com/detail/9n9mpqg9gcn2) `💰`
 - `WDA` [PredatorLite](https://github.com/XYZ1024-alt/PredatorLite) <sup>`FOSS`</sup>
+- `WDM` [PrintDialogX](https://github.com/Fei-Sheng-Wu/PrintDialogX) <sup>`FOSS`</sup>
 - `WD` [ProcessKeeper](https://github.com/KangQiovo/ProcessKeeper) <sup>`FOSS`</sup>
 - `WDM` [ProcImg - Bulk Image Resizer/Converter](https://apps.microsoft.com/detail/9mspnst4vrj0)
 - `WD` [ProRecovery - File Recovery](https://apps.microsoft.com/detail/9ppj7z98sr6w)
@@ -1463,6 +1563,7 @@ Last 2 apps that were recently added to list!
 - `WD` [Reframe](https://github.com/shuiandy/Reframe) <sup>`FOSS`</sup>
 - `WDM` [Registry Editor Valley](https://github.com/0x5bfa/RegistryEditor) <sup>`FOSS`</sup>
 - `WDA` [Rememory | Clipboard Manager](https://apps.microsoft.com/detail/9nkgmcqgvpl1) <sup>`FOSS`</sup>
+- `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
 - `WDM` [Remote Toolbox](https://github.com/sixiaolong1117/WinWoL) <sup>`FOSS`</sup>
 - `WDM` [Rename WinUI](https://apps.microsoft.com/detail/9n43msj4r03p)
 - `WD` [RepoBackup](https://github.com/GuildOfCalamity/RepoBackup) `📆` <sup>`FOSS`</sup>
@@ -1531,7 +1632,10 @@ Last 2 apps that were recently added to list!
 - `WDM` [Utils for Nearby Sharing](https://github.com/nearby-sharing/windows) <sup>`FOSS`</sup>
 - `WD` [UUP Media Creator](https://apps.microsoft.com/store/detail/uup-media-creator/9N1Z0JXB224X) <sup>`FOSS`</sup>
 - `WD` [UWin](https://github.com/bnsware/UWin) <sup>`FOSS`</sup>
+- `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
 - `WD` [VolumeCtrl - Control App Volume](https://apps.microsoft.com/detail/9p5t8mc7nhsm)
+- `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
 - `WDM` [Wake on LAN](https://apps.microsoft.com/detail/9N0JJ4VHZ6X5)
 - `WDA` [Watt Toolkit](https://apps.microsoft.com/detail/9mtcfhs560ng)
 - `WDM` [Wave Link 3.0](https://www.elgato.com/ww/en/s/downloads?filter=beta) `📆`
@@ -1624,4 +1728,3 @@ Last 2 apps that were recently added to list!
 - `WDM` [WDCable](https://github.com/jingcjie/WDCableWUI) <sup>`FOSS`</sup>
 - `WD` [WinUI-BBS](https://github.com/tzhx12/WinUI-BBS) <sup>`FOSS`</sup>
 - `WDM` [xaowo win](https://apps.microsoft.com/detail/9n16m161glxr)
-
