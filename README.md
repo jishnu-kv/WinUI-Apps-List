@@ -293,6 +293,7 @@ Last 47 apps that were recently added to list!
 - `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
 - `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 - `WD` [Remio](https://remio.net/?ct=gh-winui)
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
