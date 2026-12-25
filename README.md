@@ -244,7 +244,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 44 apps that were recently added to list!
+Last 45 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -290,6 +290,9 @@ Last 44 apps that were recently added to list!
 - `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
 - `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -328,6 +331,7 @@ Last 44 apps that were recently added to list!
 - `WDM` [Paperclip by FireCube](https://apps.microsoft.com/detail/9nwk37s35v5t)
 - `WDA` [Perfect Memory](https://apps.microsoft.com/detail/XP9M33WLFS472F)
 - `WDM` [Rodel Agent](https://github.com/Richasy/Rodel.Agent) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 - `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) <sup>`FOSS`</sup>
 - `WDM` [UnoVibe](https://apps.microsoft.com/detail/9mt9hq2n9cnx)
 - `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) <sup>`FOSS`</sup>
@@ -925,6 +929,7 @@ Last 44 apps that were recently added to list!
 - `WD` [PageFabric](https://apps.microsoft.com/detail/9p170799pf3q)
 - `WD` [Painto](https://github.com/BradleyBao/Painto) <sup>`FOSS`</sup>
 - `WDM` [Plotree](https://github.com/Htkym/Plotree) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc) <!-- logo: https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png -->
 - `WDM` [Sketchable Plus](https://apps.microsoft.com/store/detail/sketchable-plus/9MZZLHTZ5N02)
 - `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
 - `WDM` [Summer](https://github.com/sh0ckj0ckey/Summer) <sup>`FOSS`</sup>
@@ -1116,6 +1121,7 @@ Last 44 apps that were recently added to list!
 - `WDM` [Pomodoro Timer - Focus](https://apps.microsoft.com/detail/9PCBNR8L2J55) `💰`
 - `WDA` [QuickNav](https://github.com/FrozenAssassine/QuickNav) <sup>`FOSS`</sup>
 - `WD` [QuinSlate](https://github.com/SergeyLukashov/QuinSlate) <sup>`FOSS`</sup>
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Go - Remote Control](https://apps.microsoft.com/detail/9n99j8rgqrcd) `💰`
 - `WDM` [Restless](https://github.com/silentq/Restless) <sup>`FOSS`</sup>
 - `WDM` [S Renamer - Rename Multiple Files and Folders](https://apps.microsoft.com/detail/9npl1hpr5kmb) `💰`
@@ -1148,6 +1154,7 @@ Last 44 apps that were recently added to list!
 - `WDM` [WindowSill](https://getwindowsill.app/)
 - `WD` [WinUI3 File Search Engine](https://github.com/israel-dryer/WinUI3-File-Search-Engine) <sup>`FOSS`</sup>
 - `WD` [Words come true](https://apps.microsoft.com/detail/9pdz7s5z1zh2)
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
