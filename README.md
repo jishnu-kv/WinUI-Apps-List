@@ -245,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 50 apps that were recently added to list!
+Last 51 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
