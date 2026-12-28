@@ -245,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 46 apps that were recently added to list!
+Last 47 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -276,6 +276,7 @@ Last 46 apps that were recently added to list!
 - `WDM` [Porthole](https://github.com/celloza/porthole) <sup>`FOSS`</sup>
 - `WDM` [PrintDialogX](https://github.com/Fei-Sheng-Wu/PrintDialogX) <sup>`FOSS`</sup>
 - `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
 - `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
@@ -1120,6 +1121,7 @@ Last 46 apps that were recently added to list!
 - `WDM` [Pomodoro Timer - Focus](https://apps.microsoft.com/detail/9PCBNR8L2J55) `💰`
 - `WDA` [QuickNav](https://github.com/FrozenAssassine/QuickNav) <sup>`FOSS`</sup>
 - `WD` [QuinSlate](https://github.com/SergeyLukashov/QuinSlate) <sup>`FOSS`</sup>
+- `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Go - Remote Control](https://apps.microsoft.com/detail/9n99j8rgqrcd) `💰`
 - `WDM` [Restless](https://github.com/silentq/Restless) <sup>`FOSS`</sup>
 - `WDM` [S Renamer - Rename Multiple Files and Folders](https://apps.microsoft.com/detail/9npl1hpr5kmb) `💰`
