@@ -245,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 47 apps that were recently added to list!
+Last 48 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -278,6 +278,7 @@ Last 47 apps that were recently added to list!
 - `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
 - `WD` [Remio](https://remio.net/?ct=gh-winui)
 - `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
 - `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
 - `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
@@ -929,6 +930,7 @@ Last 47 apps that were recently added to list!
 - `WD` [PageFabric](https://apps.microsoft.com/detail/9p170799pf3q)
 - `WD` [Painto](https://github.com/BradleyBao/Painto) <sup>`FOSS`</sup>
 - `WDM` [Plotree](https://github.com/Htkym/Plotree) <sup>`FOSS`</sup>
+- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc) <!-- logo: https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png -->
 - `WDM` [Sketchable Plus](https://apps.microsoft.com/store/detail/sketchable-plus/9MZZLHTZ5N02)
 - `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
 - `WDM` [Summer](https://github.com/sh0ckj0ckey/Summer) <sup>`FOSS`</sup>
