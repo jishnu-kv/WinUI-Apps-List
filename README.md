@@ -245,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 48 apps that were recently added to list!
+Last 49 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -281,6 +281,7 @@ Last 48 apps that were recently added to list!
 - `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
 - `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 - `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
 - `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
 - `WDM` [Tailscale](https://tailscale.com/download/windows)
@@ -333,6 +334,7 @@ Last 48 apps that were recently added to list!
 - `WDM` [Paperclip by FireCube](https://apps.microsoft.com/detail/9nwk37s35v5t)
 - `WDA` [Perfect Memory](https://apps.microsoft.com/detail/XP9M33WLFS472F)
 - `WDM` [Rodel Agent](https://github.com/Richasy/Rodel.Agent) <sup>`FOSS`</sup>
+- `WDM` [SideNote Pro](https://apps.microsoft.com/detail/9MW6HXSGF59S) `💰`
 - `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) <sup>`FOSS`</sup>
 - `WDM` [UnoVibe](https://apps.microsoft.com/detail/9mt9hq2n9cnx)
 - `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) <sup>`FOSS`</sup>
