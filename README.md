@@ -245,7 +245,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 49 apps that were recently added to list!
+Last 50 apps that were recently added to list!
 
 - `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
 - `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
@@ -292,6 +292,7 @@ Last 49 apps that were recently added to list!
 - `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup>
 - `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
 - `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
+- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 - `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
 - `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup>
