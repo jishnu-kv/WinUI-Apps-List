@@ -286,6 +286,7 @@ Last 50 apps that were recently added to list!
 - `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
 - `WDM` [Tailscale](https://tailscale.com/download/windows)
 - `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
 - `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
 - `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
@@ -1215,6 +1216,7 @@ Last 50 apps that were recently added to list!
 ### Bluesky
 
 - `WDM` [Darksky (Preview)](https://apps.microsoft.com/detail/9np22dtfscts) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
 - `WDM` [Traysky](https://github.com/Tray-Land/traysky) <sup>`FOSS`</sup>
 
 ### Discord
