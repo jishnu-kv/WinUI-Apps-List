@@ -250,6 +250,7 @@ Last 4 apps that were recently added to list!
 - `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
 - `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
@@ -1540,6 +1541,7 @@ Last 4 apps that were recently added to list!
 - `WD` [UUP Media Creator](https://apps.microsoft.com/store/detail/uup-media-creator/9N1Z0JXB224X) <sup>`FOSS`</sup>
 - `WD` [UWin](https://github.com/bnsware/UWin) <sup>`FOSS`</sup>
 - `WD` [VolumeCtrl - Control App Volume](https://apps.microsoft.com/detail/9p5t8mc7nhsm)
+- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
 - `WDM` [Wake on LAN](https://apps.microsoft.com/detail/9N0JJ4VHZ6X5)
 - `WDA` [Watt Toolkit](https://apps.microsoft.com/detail/9mtcfhs560ng)
 - `WDM` [Wave Link 3.0](https://www.elgato.com/ww/en/s/downloads?filter=beta) `📆`
