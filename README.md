@@ -1,4 +1,4 @@
-<h1 align="center">WinUI Apps List</h1>
+<img width="611" height="56" alt="image" src="https://github.com/user-attachments/assets/8a507e1f-5bae-449f-bb87-7ad0760c9328" /><h1 align="center">WinUI Apps List</h1>
 
 The following is a curated list of applications designed in alignment with the Windows 11 design language, whether built with WinUI 3, UWP, WPF, or related frameworks.
 
@@ -293,6 +293,7 @@ Last 51 apps that were recently added to list!
 - `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup>
 - `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
 - `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
+- `WDM` [WinZap](https://github.com/chaika1h/WinZap) <sup>`FOSS`</sup>
 - `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
 - `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
 - `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
