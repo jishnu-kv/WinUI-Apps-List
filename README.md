@@ -1250,6 +1250,7 @@ Last 51 apps that were recently added to list!
 
 ### WhatsApp
 
+- `WDM` [WinZap](https://github.com/chaika1h/WinZap) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/chaika1h/WinZap/main/app/Assets/WinZap-256.png -->
 - `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
