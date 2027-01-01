@@ -254,6 +254,7 @@ Last 51 apps that were recently added to list!
 - `WDM` [Claude Usage for Windows](https://github.com/sr-kai/claudeusagewin) <sup>`FOSS`</sup>
 - `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
 - `WDM` [Comrade](https://github.com/antoniovazquezblanco/Comrade) <sup>`FOSS`</sup>
+- `WD` [DeskCal](https://apps.microsoft.com/detail/9NPF56DQ78XB) `💰` <!-- logo: https://deskcal.app/favicon.png -->
 - `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
 - `WD` [DocWen](https://github.com/ZHYX91/docwen) <sup>`FOSS`</sup>
 - `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
@@ -1100,6 +1101,7 @@ Last 51 apps that were recently added to list!
 - `WDM` [Clipboard Canvas](https://apps.microsoft.com/detail/9nn2nzg8rltb)
 - `WDM` [Control A](https://apps.microsoft.com/detail/9pb9sl4vbwd2)
 - `WDM` [CtrlHelp](https://apps.microsoft.com/detail/9mvpjxnskdrr)
+- `WD` [DeskCal](https://apps.microsoft.com/detail/9NPF56DQ78XB) `💰` <!-- logo: https://deskcal.app/favicon.png -->
 - `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
 - `WD` [Easy Document Office](https://apps.microsoft.com/detail/9nsq7m2g3n0g)
 - `WD` [EasyHome3D](https://github.com/uponatime2019/EasyHome3D) <sup>`FOSS`</sup>
